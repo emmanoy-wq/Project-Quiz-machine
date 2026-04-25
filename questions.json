@@ -1,0 +1,86 @@
+[
+    {
+        "type": "multiple_choice",
+        "text": "What is the correct way to create a list in Python?",
+        "answer": "B",
+        "options": [
+            "A. list = (1, 2, 3)",
+            "B. list = [1, 2, 3]",
+            "C. list = {1, 2, 3}",
+            "D. list = <1, 2, 3>"
+        ],
+        "difficulty": "easy"
+    },
+    {
+        "type": "multiple_choice",
+        "text": "Which keyword is used to handle exceptions in Python?",
+        "answer": "C",
+        "options": [
+            "A. catch",
+            "B. handle",
+            "C. except",
+            "D. error"
+        ],
+        "difficulty": "easy"
+    },
+    {
+        "type": "true_false",
+        "text": "In Python, a tuple is mutable.",
+        "answer": "false",
+        "difficulty": "easy"
+    },
+    {
+        "type": "true_false",
+        "text": "A class can inherit from multiple parent classes in Python.",
+        "answer": "true",
+        "difficulty": "medium"
+    },
+    {
+        "type": "fill_blank",
+        "text": "The keyword to define a function in Python is ______.",
+        "answer": "def",
+        "difficulty": "easy"
+    },
+    {
+        "type": "fill_blank",
+        "text": "To create a child class that inherits from a parent class called Animal, you write: class Dog(______):",
+        "answer": "animal",
+        "difficulty": "medium"
+    },
+    {
+        "type": "multiple_choice",
+        "text": "What does the 'self' parameter refer to in a Python class method?",
+        "answer": "A",
+        "options": [
+            "A. The current instance of the class",
+            "B. The class itself",
+            "C. The parent class",
+            "D. A global variable"
+        ],
+        "difficulty": "medium"
+    },
+    {
+        "type": "multiple_choice",
+        "text": "Which of the following is a valid list comprehension?",
+        "answer": "B",
+        "options": [
+            "A. [for x in range(5): x * 2]",
+            "B. [x * 2 for x in range(5)]",
+            "C. [x * 2 in range(5)]",
+            "D. [for x * 2 in range(5)]"
+        ],
+        "difficulty": "medium"
+    },
+    {
+        "type": "true_false",
+        "text": "The 'finally' block in a try/except statement runs only when an exception occurs.",
+        "answer": "false",
+        "difficulty": "medium"
+    },
+    {
+        "type": "fill_blank",
+        "text": "To make a variable private in a Python class, you prefix its name with ______ (two underscores).",
+        "answer": "__",
+        "difficulty": "hard"
+    }
+]
