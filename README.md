@@ -1,8 +1,8 @@
 # Project 3: Quiz Game Engine
 
 ## Team Members
-- Member 1 (Name)
-- Member 2 (Name)
+- Member 1 - Emmanuel Oyekanmi
+- Member 2 - Bose 
 - Member 3 (Name)
 
 ## Description
