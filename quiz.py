@@ -48,11 +48,11 @@ class Quiz:
             try:
                 qtype = entry.get("type")
                 if qtype == "multiple_choice":
-                    questions.append(MultipleChoice.from_dict(entry))
+                    questions.append(MultipleChoice.to_dict(entry))
                 elif qtype == "true_false":
-                    questions.append(TrueFalse.from_dict(entry))
-                elif qtype == "fill_in_the_blank":
-                    questions.append(FillInTheBlank.from_dict(entry))
+                    questions.append(TrueFalse.to_dict(entry))
+                elif qtype == "fill_blank":
+                    questions.append(FillInTheBlank.to_dict(entry))
                 else:
                     raise InvalidQuestionFormatError(f"Unknown question type: {qtype}")
             except (KeyError, ValueError) as e:
