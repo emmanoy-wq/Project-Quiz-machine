@@ -2,7 +2,7 @@
 
 ## Team Members
 - Member 1 - Emmanuel Oyekanmi
-- Member 2 - Bose 
+- Member 2 - Bose Adewunmi
 - Member 3 (Name)
 
 ## Description
